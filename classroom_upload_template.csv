@@ -1,0 +1,11 @@
+id,name,building,floor,capacity,type,features,suitableFor
+A101,Room A101,Main Building,1st Floor,30,Lecture Hall,"Projector,Whiteboard,Air Conditioning","Theory,Seminar"
+A102,Room A102,Main Building,1st Floor,25,Lecture Hall,"Projector,Whiteboard","Theory"
+A201,Room A201,Main Building,2nd Floor,40,Lecture Hall,"Smart Board,Projector,Sound System","Theory,Seminar"
+B101,Room B101,Science Building,1st Floor,25,Science Lab,"Lab Equipment,Safety Equipment,Fume Hood","Practical,Workshop"
+B102,Room B102,Science Building,1st Floor,20,Computer Lab,"Computers,Projector,Internet Connectivity","Practical,Theory"
+B201,Room B201,Science Building,2nd Floor,35,Physics Lab,"Lab Equipment,Projector,Safety Equipment","Practical,Workshop"
+C101,Room C101,Arts Building,1st Floor,50,Auditorium,"Smart Board,Sound System,Microphone System,Projector","Seminar,Lecture"
+C201,Room C201,Arts Building,2nd Floor,30,Classroom,"Whiteboard,Projector,Air Conditioning","Theory,Seminar"
+D101,Room D101,Engineering Building,1st Floor,45,Workshop,"Equipment,Power Supply,Ventilation","Practical,Workshop"
+D102,Room D102,Engineering Building,1st Floor,20,Design Lab,"Computers,Projector,Internet Connectivity,Air Conditioning","Practical,Theory"

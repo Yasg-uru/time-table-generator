@@ -1,0 +1,6 @@
+id,name,email,phone,department,designation,qualification,experience,subjects,maxHoursPerWeek,priority,status
+ITF001,Dr. Asha Verma,asha.verma.it@example.edu,919876500001,Information Technology,Professor,PhD in Computer Science,14 years,"Programming Fundamentals,Data Structures",18,high,active
+ITF002,Prof. Rohan Nair,rohan.nair.it@example.edu,919876500002,Information Technology,Associate Professor,MTech in Information Technology,10 years,"Database Systems,Computer Networks",18,high,active
+ITF003,Ms. Neha Kulkarni,neha.kulkarni.it@example.edu,919876500003,Information Technology,Assistant Professor,MTech in Software Engineering,6 years,"Web Technology,Object Oriented Programming",20,medium,active
+ITF004,Mr. Arjun Mehta,arjun.mehta.it@example.edu,919876500004,Information Technology,Lecturer,MTech in Data Science,4 years,"Discrete Mathematics,Python Programming",20,medium,active
+ITF005,Ms. Priya Shah,priya.shah.it@example.edu,919876500005,Information Technology,Assistant Professor,MTech in Cyber Security,5 years,"Operating Systems,Information Security",20,medium,active

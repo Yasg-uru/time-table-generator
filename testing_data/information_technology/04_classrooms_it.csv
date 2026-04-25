@@ -1,0 +1,7 @@
+id,name,building,floor,capacity,type,features,priority,status
+ITR101,IT Smart Lecture Hall 1,Technology Block,1st Floor,70,Lecture Hall,"Projector,Smart Board,Air Conditioning,WiFi",high,available
+ITR102,IT Smart Lecture Hall 2,Technology Block,1st Floor,70,Lecture Hall,"Projector,Whiteboard,Air Conditioning,WiFi",high,available
+ITR201,IT Tutorial Room 1,Technology Block,2nd Floor,40,Tutorial Room,"Whiteboard,Projector,WiFi",medium,available
+ITR202,IT Tutorial Room 2,Technology Block,2nd Floor,40,Tutorial Room,"Whiteboard,Projector,WiFi",medium,available
+ITL301,IT Computer Lab 1,Technology Block,3rd Floor,40,Computer Lab,"Computers,Projector,WiFi,Air Conditioning",high,available
+ITL302,IT Computer Lab 2,Technology Block,3rd Floor,40,Computer Lab,"Computers,Projector,WiFi,Air Conditioning",high,available

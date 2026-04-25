@@ -1,0 +1,7 @@
+id,name,code,department,program,year,semester,credits,totalHoursPerWeek,enrolledStudents,assignedTeachers,requiredRoomType,isActive,theorySessionsPerWeek,theoryDuration,practicalSessionsPerWeek,practicalDuration,tutorialSessionsPerWeek,tutorialDuration
+ITC101,Programming Fundamentals,IT101,Information Technology,Bachelor of Technology in Information Technology,1,1,4,5,120,"ITF001,ITF003",Lecture Hall,true,3,60,1,120,0,60
+ITC102,Digital Logic and Computer Organization,IT102,Information Technology,Bachelor of Technology in Information Technology,1,1,4,4,120,"ITF005",Lecture Hall,true,3,60,0,120,1,60
+ITC103,Mathematics for Computing,IT103,Information Technology,Bachelor of Technology in Information Technology,1,1,4,4,120,"ITF004",Lecture Hall,true,4,60,0,120,0,60
+ITC104,Web Technology Basics,IT104,Information Technology,Bachelor of Technology in Information Technology,1,1,3,4,120,"ITF003",Computer Lab,true,2,60,1,120,0,60
+ITC105,Database Fundamentals,IT105,Information Technology,Bachelor of Technology in Information Technology,1,1,4,5,120,"ITF002",Computer Lab,true,3,60,1,120,0,60
+ITC106,Computer Networks Essentials,IT106,Information Technology,Bachelor of Technology in Information Technology,1,1,3,4,120,"ITF002",Lecture Hall,true,3,60,0,120,1,60

@@ -1,0 +1,6 @@
+id,name,code,school,type,duration,totalSemesters,status,description
+P001,Bachelor of Technology in Computer Science and Engineering,BTECH-CSE,School of Engineering,Bachelor,4,8,Active,"Undergraduate program focused on software, systems, and computing fundamentals"
+P002,Bachelor of Technology in Information Technology,BTECH-IT,School of Engineering,Bachelor,4,8,Active,"Undergraduate program focused on software development and IT systems"
+P003,Master of Technology in Data Science,MTECH-DS,School of Computing,Master,2,4,Active,"Postgraduate program covering data analytics, AI, and machine learning"
+P004,Diploma in Computer Applications,DCA,School of Applied Sciences,Diploma,1,2,Active,"Short-term program covering office applications, programming basics, and IT skills"
+P005,Certificate in Artificial Intelligence,CAI,School of Computing,Certificate,1,2,Active,"Short certificate program introducing AI concepts and practical tools"

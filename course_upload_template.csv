@@ -1,0 +1,6 @@
+id,name,code,department,program,year,semester,credits,totalHoursPerWeek,enrolledStudents,assignedTeachers,requiredRoomType,isActive
+CSE101,Programming Fundamentals,CSE101,Computer Science,Bachelor of Technology in Computer Science and Engineering,1,1,4,5,60,"T001",Lecture Hall,true
+CSE102,Data Structures,CSE102,Computer Science,Bachelor of Technology in Computer Science and Engineering,1,2,4,5,60,"T002",Lecture Hall,true
+CSE201,Database Management Systems,CSE201,Computer Science,Bachelor of Technology in Computer Science and Engineering,2,1,4,4,55,"T001,T002",Lecture Hall,true
+IT301,Web Development,IT301,Information Technology,Bachelor of Technology in Information Technology,3,1,3,4,50,"T003",Computer Lab,true
+DS501,Machine Learning,DS501,Data Science,Master of Technology in Data Science,1,1,4,5,30,"T004",Computer Lab,true
